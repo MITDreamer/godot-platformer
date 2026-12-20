@@ -1,2 +1,2 @@
 # Godot-Platformer
-Hello there, reviewer! This is my Godot Platformer Game, made using the Godot Platformer Hack Club PHANTOM guide. My actual game is in my Itch. Io Demo link, but this Repo will only have this README and code for the game. Thank you so much for reviewing my game, hope it get's a good value! 
+Hello there, reviewer! This is my Godot Platformer Game, made using the Godot Platformer Hack Club PHANTOM guide. My actual game is in my Itch. Io Demo link, but this Repo will only have this README, code for the game, and the zip file. The Zip File won't be much unless you download it raw. I am sorry that this Github Repo doesn't have much, but this is the most I can do. Please reply in Slack for anything I could fix. Thank you!
