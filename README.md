@@ -10,7 +10,7 @@ There are arrows in the game, and they have borders that prevents you from jumpi
 <img width="790" height="524" alt="Screenshot 2026-12-22 111152" src="https://github.com/user-attachments/assets/80a7dff6-0c07-465c-8eb0-cbad40580c1f" />
 
 
-Good luck on beating my record! (33 seconds).
+Good luck on beating my record! (32 seconds).
 
 
   
